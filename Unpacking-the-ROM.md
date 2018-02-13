@@ -6,3 +6,4 @@
 ## Steps
 1. Open the ROM ISO in UMDGen and navigate into "INSDIR"
 2. Right-click "INSTALL.DNS" and select "Extract Selected..."
+![UMDGen Extract Selected](blob/master/images/umdGenExtract.png)

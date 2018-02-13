@@ -4,6 +4,10 @@
 * [CriPackTools](https://github.com/esperknight/CriPakTools)
 
 ## Steps
-1. Open the ROM ISO in UMDGen and navigate into "INSDIR"
+1. Open the ROM's ISO file in UMDGen and navigate into "INSDIR"
 2. Right-click "INSTALL.DNS" and select "Extract Selected..."
-[[blob/master/images/umdGenExtract.png]]
+
+[[/images/umdGenExtract.png | width=600px | alt=UMDGen Extract Selected]]
+
+3. Extract the file into the folder where you have pgdecrypt.
+4. Rename extracted "INSTALL.DNS" to "data.bin"

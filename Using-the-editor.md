@@ -1,1 +1,1 @@
-# Using the editor
+This guide is all about the functionality of the editor.

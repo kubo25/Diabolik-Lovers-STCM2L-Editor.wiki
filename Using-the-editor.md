@@ -43,7 +43,7 @@ Right-clicking a text line opens a context menu with three items:
 * **Delete**: deletes the right-clicked line
 * **Insert new line**: inserts a new line
 
-### Inserting a new line
+## Inserting a new line
 By clicking an option in the context menu or the **Add new line** button it's possible to insert a new line.
 
 The context menu options allow inserting the new line before or after the right-clicked one and the **Add new line** button adds a new line at the end of the open text.

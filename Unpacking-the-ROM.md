@@ -1,8 +1,8 @@
 All the files that are needed to translate the game are contained in a PGD encrypted CPK archive named **INSTALL.DNS**. To get to the files it's necessary to extract it from the ROM, decrypt it and unpack it.
 ## Necessary tools
-* [UMDGen](https://www.romhacking.net/utilities/1218/): to extract files from the ROM
+* [UMDGen](https://www.romhacking.net/utilities/1218/): to extract files from the ROM.
 * [pgdecrypt](https://www.dropbox.com/s/m60abir4gbgthr1/pgdecrypt.rar?dl=0): To decrypt the archive. Credit goes to [Belmondo](https://gbatemp.net/threads/pgd-encrypter.432029/)
-* [CriPackTools](https://github.com/esperknight/CriPakTools): To unpack the decrypted CPK
+* [CriPackTools](https://github.com/esperknight/CriPakTools): To unpack the decrypted CPK.
 
 ## Steps
 1. Open the ROM's ISO file in UMDGen and navigate into **INSDIR**.
